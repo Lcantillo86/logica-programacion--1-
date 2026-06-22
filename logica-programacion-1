@@ -1,0 +1,33 @@
+let numeros = [ num1, num2, num3];
+num1 = 12
+num2 = 6
+num3 = 3
+
+let num1 = Number(prompt("ingrese primer numero"));
+let num2 = Number(prompt("ingrese segundo numero"));
+let num3 = Number(prompt("ingrese tercer numero"));
+
+
+// 1. COMPARACIONES (El corazon de las decisiones)
+// 
+
+// Una comparación siempre devuelve true (verdadero) o false (falso)
+console.log("=== COMPARACIONES BÁSICAS ===");
+
+console.log("12 > 6:", 12 > 6); // true (12 es mayor que 6)
+console.log("12 < 3:", 12< 3); // false (12 no es menor que 3)
+console.log("12>= 6:", 12>= 6); // true (12 es mayor o igual que 6)
+console.log("12<= 3:", 12<= 3); // false (12 no es menor o igual que 3)
+console.log("12=== 6:", 12 === 6); // true (valor y tipo son iguales)
+console.log("12=== '3':", 12 === '3'); // false (número vs texto)
+console.log("12!== '6':", 12!== '6'); // true (son diferentes en tipo)
+console.log("");
+
+
+// El operador módulo (%) devuelve el RESTO de una división
+console.log("OPERADOR MÓDULO (%)");
+console.log("10 % 3 =", 10 % 3);   // 1 (10 dividido 3 da 3, sobran 1)
+console.log("15 % 5 =", 15 % 5);   // 0 (15 dividido 5 da 3 exacto, sobra 0)
+console.log("7 % 4 =", 7 % 4);     // 3 (7 dividido 4 da 1, sobran 3)
+console.log("");
+
